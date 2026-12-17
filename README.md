@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Лаба 16: Работа с API, JSON/CSV и бэкапы данных
 
 Стойков
@@ -8,3 +9,6 @@
 ## Как запустить
 pip install -r requirements.txt
 python main.py   # на Ubuntu: python3 main.py
+=======
+# lab16
+>>>>>>> ad037aea284a30dc5a1c07ef2bff2a4662bf29b9
